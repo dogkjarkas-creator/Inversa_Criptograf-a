@@ -85,6 +85,6 @@ def Det_Orig():
 
  
 tk.Button(root, text="Crear Matriz", command=Created_Matrix).grid(row=2, column=0)
-tk.Button(root, text="Determinante", command=Det_Orig).grid(row=3, column=0)
+# tk.Button(root, text="Determinante", command=Det_Orig).grid(row=3, column=0)
 
 root.mainloop()
