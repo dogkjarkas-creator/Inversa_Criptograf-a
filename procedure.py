@@ -59,13 +59,26 @@ def Matriz_Adjunta(matriz):
                 cofactor = ((-1)**(i+j)) * Determinante(SubMatriz)
                 adjunta[j][i] = cofactor
 
-        return adjunta  
+        return adjunta 
+
+
+
+def Inversar(matriz):
+    n = len(matriz) 
+    det = Determinante(matriz) 
+    M_Adjunta = Matriz_Adjunta(matriz) 
+
+    inversa = [[M_Adjunta[i][j] / det for j in range(n)] for i in range(n)]
+    return inversa 
+
+
+  
+
 
 
 
     
-
-
+ 
 
 
 
